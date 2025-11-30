@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1077380045576",
+    "project_id": "foodwise-d2fcf",
+    "storage_bucket": "foodwise-d2fcf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1077380045576:android:11c8048a5bba3760faaabd",
+        "android_client_info": {
+          "package_name": "com.example.foodwise"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbURwTOL53MItA7RLXw9OFgMnV9vqg60c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
